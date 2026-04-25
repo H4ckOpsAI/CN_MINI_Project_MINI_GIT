@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MiniGit – File Version Control</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <h1>📁 MiniGit</h1>
+    <p>A lightweight file version control system</p>
+    <p>Distributed File Version Control System (MiniGit)
+using Java Sockets + HTTP Server + HTML/CSS/JS Frontend</p>
+  </header>
+
+  <main>
+    <!-- Upload Section -->
+    <section id="upload-section">
+      <h2>Upload a File</h2>
+      <form id="uploadForm">
+        <input type="text" id="username" placeholder="Your name" />
+        <input type="text" id="commitMessage" placeholder="Commit message" />
+        <input type="file" id="fileInput" required />
+        <button type="submit">Upload</button>
+      </form>
+      <p id="uploadStatus"></p>
+    </section>
+
+    <!-- Files Section -->
+    <section id="files-section">
+      <div class="section-header">
+        <h2>Tracked Files</h2>
+        <button id="refreshBtn">⟳ Refresh List</button>
+      </div>
+      <table id="filesTable">
+        <thead>
+          <tr>
+            <th>File Name</th>
+            <th>Size (KB)</th>
+            <th>Last Modified</th>
+            <th>Version</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="filesBody">
+          <!-- Filled dynamically -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- Modal for commit history -->
+  <dialog id="historyModal">
+    <div class="modal-content">
+      <h3>Commit History</h3>
+      <pre id="historyText"></pre>
+      <button id="closeModal">Close</button>
+    </div>
+  </dialog>
+
+  <footer>
+    <p>MiniGit © 2025 – Built using HTML + Java Socket Backend</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

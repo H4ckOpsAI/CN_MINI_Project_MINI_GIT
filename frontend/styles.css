@@ -1,0 +1,186 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  background: #f5f7fa;
+  color: #333;
+}
+
+header {
+  background: #007bff;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+main {
+  padding: 30px;
+  max-width: 900px;
+  margin: 30px auto;
+  background: white;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  border-radius: 12px;
+}
+
+h2 {
+  color: #007bff;
+  margin-top: 0;
+}
+
+/* Upload Section */
+#upload-section {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+#uploadForm {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+#uploadForm input[type="text"] {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+#uploadForm input[type="text"]:focus {
+  border-color: #007bff;
+}
+
+#fileInput {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: transform 0.1s, background 0.2s;
+}
+
+button:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+}
+
+button.blue { background: #007bff; }
+button.green { background: #28a745; }
+button.gray { background: #6c757d; }
+button.green:hover { background: #1e7e34; }
+button.gray:hover { background: #545b62; }
+
+#uploadStatus {
+  margin-top: 10px;
+  color: #28a745;
+  font-weight: bold;
+}
+
+/* Table Section */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background: #f1f1f1;
+}
+
+tr:hover {
+  background: #f9fbff;
+  transition: background 0.2s;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  margin-top: 30px;
+  font-size: 0.9rem;
+}
+
+/* Modal for history */
+dialog#historyModal {
+  border: none;
+  border-radius: 10px;
+  padding: 0;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+  width: 500px;
+  max-width: 90%;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.modal-content {
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+}
+
+.modal-content h3 {
+  margin-top: 0;
+  color: #007bff;
+}
+
+#historyText {
+  background: #f9fafc;
+  padding: 10px;
+  border-radius: 6px;
+  font-family: monospace;
+  font-size: 0.9rem;
+  white-space: pre-wrap;
+  max-height: 400px;
+  overflow-y: auto;
+  line-height: 1.4;
+}
+
+#closeModal {
+  margin-top: 10px;
+  width: 100%;
+  background: #6c757d;
+  border: none;
+  padding: 8px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+#closeModal:hover {
+  background: #5a6268;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
